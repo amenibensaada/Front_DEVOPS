@@ -2,7 +2,7 @@
 
 An Angular/TypeScript academic frontend for products, stock, invoices, settlements, operators and activity sectors. Includes a multi-stage Docker build and an Nginx configuration serving the single-page app.
 
-This is an earlier learning project, separate from Ameni’s current professional work. [Current software engineering portfolio](https://amenibensaadaportfolio.netlify.app/?utm_source=github&utm_medium=profile&utm_campaign=personal_brand).
+This is an earlier learning project, separate from Ameni’s current professional work. [Current software engineering portfolio](https://amenibensaada.tn/?utm_source=github&utm_medium=profile&utm_campaign=personal_brand).
 
 ## Features and structure
 
